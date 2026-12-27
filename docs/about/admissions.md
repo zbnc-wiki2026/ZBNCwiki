@@ -47,3 +47,4 @@
 - [院系与专业](departments.md)
 - [考证与竞赛](../study/certificates.md)
 - [奖助学金](../service/scholarships.md)
+学习中我们要保持自主思考，合理规划学习时间，劳逸结合，养成良好的学习习惯。遇到难题不要急躁，可以和同学、老师交流探讨，共同进步。
